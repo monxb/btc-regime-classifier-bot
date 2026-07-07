@@ -1,0 +1,20 @@
+{
+    "model_type": "xgboost_classifier",
+    "features": [
+        "open",
+        "volume",
+        "quote_asset_volume",
+        "number_of_trades",
+        "spread",
+        "exnet",
+        "sma_dist",
+        "ema_slope",
+        "rsi_14",
+        "volatility_20",
+        "mvrv"
+    ],
+    "target": "target",
+    "training_samples": 2204,
+    "validation_samples": 551,
+    "num_classes": 5
+}
